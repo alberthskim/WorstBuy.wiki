@@ -1,6 +1,6 @@
 # MVP Feature List
 
-WorstBuy, a BestBuy clone, is a website for all the worst items or things you can buy in the world. 
+WorstBuy, a BestBuy/Target clone, is a website for all the worst items or things you can buy in the world. 
 
 ## 💁🏻 New account creation, log in, log out, and guest/demo login
 

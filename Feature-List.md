@@ -40,6 +40,7 @@ WorstBuy, a BestBuy clone, is a website for all the worst items or things you ca
 ## 💡 Bonus Features
 
 * Implement a search feature to narrow down items by category.
+* Implement AWS for uploading pictures.
 * Implement an automated bot for helping users
 * Implement a Google API for grabbing nearest stores.
 * Ability to add comments to reviews

@@ -1,4 +1,4 @@
-## Users
+## 💁🏻 Users
 
 ### Sign Up
 
@@ -26,14 +26,14 @@
 * After successfully logging out I should be redirected to the main page with all the items.
 * I should be able to log out from any page.
 
-## Reviews
+## 📝 Reviews
 
 ### Read - Reviews
 * I should be able to see all the reviews on an item regardless of being logged in or logged off.
 * In each post I should see:
-    * Post Author and the date the review was posted.
-    * The item's review content and any associated images to the review.
-    * How long the item was owned if owned.
+    * Post Author and the date the review was posted
+    * The item's review content and any associated images to the review
+    * How long the item was owned if owned
 
 
 ### Create - Reviews
@@ -61,29 +61,59 @@
 * Once I click the delete review button, I should be prompted with a modal to confirm the delete.
 
 
-## Cart
+## 🛟 Saved Items
 
-### Read - Carts
-* I should be able to see all the items that are in my cart regardless of being logged in or logged off.
-* In my cart, I should see:
+### Read - Saved Items
+* I should be able to see all the items that I saved regardless of being logged in or logged off.
+* In my saved items, I should see:
     * Item name and Item picture
-    * Quantity
+    * Reviews
     * Price of the items
-    * An Order Summary with the item total, shipping, estimated Sales Tax, and Total.
+    * Option to add to cart
 
 
-### Create - Cart
+### Create - Saved Item
 
-* I should be able to add any items to my cart regardless of being logged in or logged off.
-* Upon clicking add to cart and viewing my cart, I should see that my item is in there.
+* I should be able to add any items to my saved list regardless of being logged in or logged off.
+* Upon clicking Save Item and viewing my Saved Items list, I should see that my item is in there.
 
 
-### Update - Cart
+### Update - Saved Item
 
-* I should be able to edit any items in my cart regardless of being logged in or logged off.
-* Upon editing my cart, I should see the changes displayed.
+* I should be able to edit any items in my saved list regardless of being logged in or logged off.
+* Upon clicking "Manage your saved items" and viewing my Saved Items list, I should be able edit my saved item list.
 
  
-### Delete - Cart
-* I should be able to delete any items in my cart regardless of being logged in or logged off.
-* Upon deleting the items from my cart, I should not see the item in my cart.
+### Delete - Saved Item
+* I should be able to delete any items in my saved list regardless of being logged in or logged off.
+* Upon removing my the items from my saved list, I should not see the item in the list.
+
+
+## 🎲 Items
+
+### Read - Items
+* I should be able to see all the items regardless of being logged in or logged off.
+* For Each Item, I should see:
+    * Item name and picture
+    * Review
+    * Price
+
+
+### Create - Items
+
+* As an admin user, I should be able to add items to the store.
+* The items form should not submit until I enter all the necessary contents.
+* Once I add an item, I should see it in the store on the top of its list.
+
+
+### Update - Items
+
+* As an admin user, I should be able to edit the items in the store.
+* The edit items form should not submit until I enter all the necessary contents.
+* Once I finish editing the items, I should see the changes in the store.
+ 
+
+### Delete - Items
+* As an admin user, I should be able to remove the items in the store.
+* Once I delete the items, I should be prompted with a modal to confirm the delete.
+* Once deleted, I should not see it in the store anymore.

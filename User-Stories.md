@@ -60,6 +60,41 @@
 * The option to delete a review should be displayed under my own posted review in the bottom when clicking the delete icon.
 * Once I click the delete review button, I should be prompted with a modal to confirm the delete.
 
+## 🛒 Carts
+
+### Read - Carts
+* I should be able to see all the items in my cart regardless of being logged in or logged off.
+* In each cart I should see:
+    * The product name and image
+    * The quantity count
+    * Shipping cost, Estimated Tax, Subtotal count
+
+
+### Create - Carts
+
+* I should be able to see add any items to my cart regardless of being logged in or logged off.
+* As I add items to the cart, I should be able to see:
+    * The product name and image
+    * The quantity count
+    * Shipping cost, Estimated Tax, Subtotal count
+
+
+### Update - Carts
+
+* I should be able to update the quantity of all the items in my cart regardless of being logged in or logged off.
+* Once updated, I should see the changes in the following areas:
+   * Quantity count changed
+   * Shipping cost, Estimated Tax, Subtotal count change
+    
+
+### Delete - Carts
+* I should be able to update the quantity of all the items in my cart regardless of being logged in or logged off.
+* Once removed from the cart, I should see the changes in the following areas:
+   * Products in my cart
+   * Quantity count changed
+   * Shipping cost, Estimated Tax, Subtotal count change
+
+
 
 ## 🛟 Saved Items
 

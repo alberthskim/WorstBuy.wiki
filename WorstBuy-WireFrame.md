@@ -27,10 +27,9 @@ The all items page will be formatted like this until more features are added wit
 ## Cart Page
 ![Screenshot 2023-06-12 at 8 38 29 PM](https://github.com/alberthskim/WorstBuy/assets/108770352/df4d9035-2d6e-4c4f-acf9-c699c54acbf4)
 
-## Single Item Page
+## Single Item Page With Reviews
 ![Screenshot 2023-06-12 at 8 39 10 PM](https://github.com/alberthskim/WorstBuy/assets/108770352/0d01c7be-0d70-4fbb-9600-671fceb2cdb4)
-   ### With Reviews Page
-   ![Screenshot 2023-06-12 at 8 41 20 PM](https://github.com/alberthskim/WorstBuy/assets/108770352/50954e04-e086-44d9-90dd-ffb8ae6cb681)
+![Screenshot 2023-06-12 at 8 41 20 PM](https://github.com/alberthskim/WorstBuy/assets/108770352/50954e04-e086-44d9-90dd-ffb8ae6cb681)
 
 
 

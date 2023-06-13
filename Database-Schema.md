@@ -1,2 +1,3 @@
 
-<img width="528" alt="Screenshot 2023-06-12 at 9 18 41 PM" src="https://github.com/alberthskim/WorstBuy/assets/108770352/b9c0d04c-9f1f-4da8-ab04-cb3a2811ba72">
+
+<img width="613" alt="Screenshot 2023-06-13 at 8 51 53 AM" src="https://github.com/alberthskim/WorstBuy/assets/108770352/3b878e1a-37d8-416c-ab25-a88702f2d09f">

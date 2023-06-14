@@ -6,20 +6,20 @@ All users whether they are logged in or not may view all items.
 
 # Reviews
 
-Get All User's Review
-```GET /api/users/:id/reviews```
+Get All Reviews
+```GET /api/reviews```
 
 Get all reviews on an item.
-```GET /api/items/:id/reviews```
+```GET /api/products/:id/reviews```
 
 Post A Review.
-```POST /api/items/:id/reviews``` 
+```POST /api/products/:productId/reviews``` 
 
 Update A Review.
-```PUT /api/items/reviews/:id``` 
+```PUT /api/products/:productId/reviews/:reviewId``` 
 
 Delete a Review.
-```DELETE /api/items/reviews/:id```
+```DELETE /api/products/:productId/reviews/:reviewId```
 
 # Cart
 Get User's Cart

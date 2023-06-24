@@ -23,7 +23,7 @@ WorstBuy, a BestBuy/Target clone, is a website for all the worst items or things
 * Only logged in users can edit their cart.
 * Only logged in users can delete items off their cart.
 
-# Bonus
+### Bonus
 * Any users whether they are logged in or logged off can see their cart.
 * Any users whether they are logged in or logged off can add to their cart.
 * Any users whether they are logged in or logged off can edit their cart.
@@ -36,7 +36,7 @@ WorstBuy, a BestBuy/Target clone, is a website for all the worst items or things
 * Only logged in users can edit their cart.
 * Only logged in users can delete items off their saved items.
 
-# Bonus
+### Bonus
 * Any users whether they are logged in or logged off can see their saved items.
 * Any users whether they are logged in or logged off can add to their saved items.
 * Any users whether they are logged in or logged off can edit their cart.

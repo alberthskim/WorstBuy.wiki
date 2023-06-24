@@ -63,7 +63,7 @@
 ## 🛒 Carts
 
 ### Read - Carts
-* I should be able to see all the items in my cart regardless of being logged in or logged off.
+* Only as a logged in user should I be able to see all the items in my cart.
 * In each cart I should see:
     * The product name and image
     * The quantity count
@@ -72,7 +72,7 @@
 
 ### Create - Carts
 
-* I should be able to see add any items to my cart regardless of being logged in or logged off.
+* Only as a logged in user should I be able to add any items to my cart.
 * As I add items to the cart, I should be able to see:
     * The product name and image
     * The quantity count
@@ -81,14 +81,14 @@
 
 ### Update - Carts
 
-* I should be able to update the quantity of all the items in my cart regardless of being logged in or logged off.
+* Only as a logged in user should I be able to update the quantity of all the items in my cart.
 * Once updated, I should see the changes in the following areas:
    * Quantity count changed
    * Shipping cost, Estimated Tax, Subtotal count change
     
 
 ### Delete - Carts
-* I should be able to update the quantity of all the items in my cart regardless of being logged in or logged off.
+* Only as a logged in user should I be able to delete all the items in my cart.
 * Once removed from the cart, I should see the changes in the following areas:
    * Products in my cart
    * Quantity count changed
@@ -99,8 +99,7 @@
 ## 🛟 Saved Items
 
 ### Read - Saved Items
-* I should be able to see all the items that I saved regardless of being logged in or logged off.
-* In my saved items, I should see:
+* Only as a logged in user should I be able to see all the items that I saved.
     * Item name and Item picture
     * Reviews
     * Price of the items
@@ -109,18 +108,18 @@
 
 ### Create - Saved Item
 
-* I should be able to add any items to my saved list regardless of being logged in or logged off.
+* Only as a logged in user should I be able to add any items to my saved list.
 * Upon clicking Save Item and viewing my Saved Items list, I should see that my item is in there.
 
 
 ### Update - Saved Item
 
-* I should be able to edit any items in my saved list regardless of being logged in or logged off.
+* Only as a logged in user should I be able to edit any items in my saved list.
 * Upon clicking "Manage your saved items" and viewing my Saved Items list, I should be able edit my saved item list.
 
  
 ### Delete - Saved Item
-* I should be able to delete any items in my saved list regardless of being logged in or logged off.
+* Only as a logged in user should I be able to delete any items in my saved list.
 * Upon removing my the items from my saved list, I should not see the item in the list.
 
 
